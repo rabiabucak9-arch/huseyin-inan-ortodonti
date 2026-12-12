@@ -50,6 +50,12 @@
 .footer-bottom a { text-decoration: underline; text-decoration-color: #78aaa8; text-underline-offset: 4px; }
 
 @media (max-width: 780px) {
+  .site-footer { background: var(--paper); color: var(--ink); }
+  .footer-wordmark, .footer-wordmark:hover { color: var(--navy) !important; }
+  .footer-wordmark .mark span, .footer-brand p, .site-footer h2 { color: var(--teal-ink); }
+  .footer-wordmark small, .footer-bottom { color: var(--ink); }
+  .footer-bottom { border-top-color: var(--line); }
+  .site-footer a:hover { color: var(--teal-ink); }
   .footer-main { grid-template-columns: 1fr 1fr; }
   .footer-brand { grid-column: 1 / -1; }
 }
@@ -60,3 +66,4 @@
   .footer-bottom { flex-direction: column; align-items: flex-start; }
   .footer-bottom span { margin-right: 0; }
 }
+
