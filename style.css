@@ -208,7 +208,22 @@ address { font-style: normal; margin-bottom: 1.2rem; }
 }
 @media (max-width: 780px) {
   .shell { width: calc(100% - 42px); }
+  .treatments { background: var(--ice); color: var(--ink); }
+  .treatments .eyebrow { color: var(--teal-ink); }
+  .treatments h2, .treatments h3 { color: var(--navy); }
+  .treatments h2 em { color: var(--teal-ink); }
+  .treatment-card, .aligner-demo, .braces-demo { background: #fff; border-color: var(--line); }
+  .treatment-card:hover { background: #fff; border-color: var(--teal); }
+  .demo-toggle:focus-visible ~ .demo-copy .demo-action { outline-color: var(--teal-ink); }
   .contact-section.shell { width: calc(100% - 16px); }
+  .contact { background: #dcefed; color: var(--ink); }
+  .contact h2, .contact p:not(.eyebrow), .contact .text-link, .contact .text-link:hover { color: var(--navy); }
+  .contact .eyebrow { color: var(--teal-ink); }
+  .contact .contact-intro { color: var(--ink); }
+  .booking-panel { background: var(--paper); border-color: #9fcfcb; color: var(--ink); box-shadow: 0 14px 32px #102a4418; }
+  .booking-panel h3 { color: var(--navy); }
+  .booking-panel p { color: var(--ink); }
+  .booking-panel .text-link, .booking-panel .text-link:hover { color: var(--teal-ink); }
   .booking-panel { padding: 14px; }
   .calendar-window { height: auto; }
   .calendar-window iframe { width: 100%; height: 760px; transform: none; }
@@ -244,3 +259,4 @@ address { font-style: normal; margin-bottom: 1.2rem; }
   .reveal.is-pending { opacity: 1; transform: none; }
   .stage-tooth { transform: none; }
 }
+
